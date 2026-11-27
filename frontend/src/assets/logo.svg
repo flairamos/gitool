@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="gt-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#212633"/>
+      <stop offset="1" stop-color="#0d1015"/>
+    </linearGradient>
+    <linearGradient id="gt-trunk" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="gt-branch" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#B4A0FA"/>
+    </linearGradient>
+    <linearGradient id="gt-head" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="url(#gt-bg)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M 430 850 L 430 232" stroke="url(#gt-trunk)" stroke-width="76"/>
+    <path d="M 430 612 C 600 612 668 528 668 438 C 668 348 600 252 430 252" stroke="url(#gt-branch)" stroke-width="76"/>
+  </g>
+  <g>
+    <circle cx="430" cy="770" r="63" fill="#151922"/>
+    <circle cx="430" cy="770" r="52" fill="url(#gt-trunk)"/>
+    <circle cx="430" cy="612" r="63" fill="#151922"/>
+    <circle cx="430" cy="612" r="52" fill="url(#gt-trunk)"/>
+    <circle cx="668" cy="438" r="63" fill="#151922"/>
+    <circle cx="668" cy="438" r="52" fill="url(#gt-branch)"/>
+    <circle cx="430" cy="252" r="66" fill="#151922"/>
+    <circle cx="430" cy="252" r="55" fill="url(#gt-head)"/>
+  </g>
+</svg>

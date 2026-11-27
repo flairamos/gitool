@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>gitool</title>
+    <script>
+      window.__errs = [];
+      window.addEventListener("error", function (e) {
+        window.__errs.push(String(e.message) + " @ " + (e.filename || "") + ":" + e.lineno + ":" + e.colno);
+      });
+      window.addEventListener("unhandledrejection", function (e) {
+        window.__errs.push("REJ: " + String((e.reason && e.reason.message) || e.reason));
+      });
+    </script>
+</head>
+<body>
+<div id="app"></div>
+<script src="./src/main.ts" type="module"></script>
+</body>
+</html>
